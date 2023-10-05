@@ -1,0 +1,30 @@
+\documentclass{tudelft-report}
+
+%!!! very important informaiton
+%% https://dzwaneveld.github.io/report/
+%% https://dzwaneveld.github.io/report/faq.html
+%% https://dzwaneveld.github.io/learn/setting-up-a-document.html
+
+
+%% Set up the bibliography
+\input{frontmatter/0-prepare}
+%%    Begin of document + Frontmatter (Roman page numbering)
+%% -----------------------------------------------------------
+
+\begin{document}
+
+
+\cite{Harshni_2020_without_abstract}
+\cite{Harshni_2020}
+
+%% Prevent urls running into margins in bibliography
+\setcounter{biburlnumpenalty}{7000}
+\setcounter{biburllcpenalty}{7000}
+\setcounter{biburlucpenalty}{7000}
+
+%% Add bibliography
+\printbibliography[title=References]
+
+
+
+\end{document}

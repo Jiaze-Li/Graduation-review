@@ -1,0 +1,17 @@
+\usepackage[style=ieee]{biblatex}
+\usepackage{siunitx}
+\addbibresource{ref.bib}
+
+%% Additional packages and commands
+\setlist{itemsep=-2pt} % Reducing white space in lists slightly
+\renewcommand{\deg}{\si{\degree}\xspace} % Use \deg easily, everywhere
+
+\newcommand{\RomanNumber}[1]{\MakeUppercase{\romannumeral #1}}
+\newcommand{\romannumber}[1]{\romannumeral #1}
+%define RomanNumber and romannumber to give cap/non-cap Roman numbers respectively
+%% ----------------------------------------------------------------------
+%%add by Jiaze Li
+\makeatletter
+\setlength\@fptop{0\p@}
+\makeatother
+\linespread{1.5}
